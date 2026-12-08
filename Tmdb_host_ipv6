@@ -1,21 +1,21 @@
 # Tmdb Hosts Start
-2600:9000:24d5:8c00:10:db24:6940:93a1              tmdb.org
-2600:9000:205a:d600:10:fb02:4000:93a1              api.tmdb.org
-2600:9000:244b:ca00:5:da10:7440:93a1               files.tmdb.org
-2600:9000:205f:dc00:e:5373:440:93a1                themoviedb.org
-2600:9000:2006:600:c:174a:c400:93a1                api.themoviedb.org
-2600:9000:205f:e600:e:5373:440:93a1                www.themoviedb.org
-2600:9000:2500:bc00:16:e4a1:eb00:93a1              auth.themoviedb.org
-2400:52e0:1a02:2::1356:1                           image.tmdb.org
-2400:52e0:1a02:2::1356:1                           images.tmdb.org
-d2bytcopxu066p.cloudfront.net.                     www.imdb.com
+2600:9000:24bb:4600:10:db24:6940:93a1              tmdb.org
+2600:9000:201e:1c00:10:fb02:4000:93a1              api.tmdb.org
+2600:9000:204d:d000:5:da10:7440:93a1               files.tmdb.org
+2600:9000:21dd:ce00:e:5373:440:93a1                themoviedb.org
+2600:9000:25f0:9e00:c:174a:c400:93a1               api.themoviedb.org
+2600:9000:21dd:4600:e:5373:440:93a1                www.themoviedb.org
+2600:9000:211f:4600:16:e4a1:eb00:93a1              auth.themoviedb.org
+2400:52e0:1a01::954:1                              image.tmdb.org
+2400:52e0:1a01::954:1                              images.tmdb.org
+tp.391b988c0-frontier.imdb.com.                    www.imdb.com
 d2bytcopxu066p.cloudfront.net.                     secure.imdb.com
-www.imdb.com.                                      s.media-imdb.com
-tp.391b988c0-frontier.imdb.com.                    www.imdb.to
-2600:1402:8000:1c::5f65:22b4                       ia.media-imdb.com
-2a04:4e42:d::272                                   f.media-amazon.com
+d2bytcopxu066p.cloudfront.net.                     s.media-imdb.com
+d2bytcopxu066p.cloudfront.net.                     www.imdb.to
+2a04:4e42:2f::272                                  ia.media-imdb.com
+2a04:4e42:2f::272                                  f.media-amazon.com
 d22ohr3ltkx6p.cloudfront.net.                      imdb-video.media-imdb.com
-# Update time: 2026-12-08T07:27:25+08:00
+# Update time: 2026-12-09T05:38:48+08:00
 # IPv4 Update url: https://raw.githubusercontent.com/hizml/CheckTMDB/refs/heads/main/Tmdb_host_ipv4
 # IPv6 Update url: https://raw.githubusercontent.com/hizml/CheckTMDB/refs/heads/main/Tmdb_host_ipv6
 # Star me: https://github.com/hizml/CheckTMDB
