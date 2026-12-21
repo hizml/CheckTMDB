@@ -1,26 +1,26 @@
 # Tmdb Hosts Start
-143.204.1.10                tmdb.org
-143.204.160.25              api.tmdb.org
-3.169.173.74                files.tmdb.org
-3.169.173.76                themoviedb.org
-18.238.238.125              api.themoviedb.org
-3.169.173.116               www.themoviedb.org
-18.161.6.14                 auth.themoviedb.org
-143.244.49.183              image.tmdb.org
-169.150.249.162             images.tmdb.org
-98.82.155.134               imdb.com
-13.33.164.215               www.imdb.com
-13.33.164.215               secure.imdb.com
-13.33.164.215               s.media-imdb.com
+13.33.4.88                  tmdb.org
+13.249.52.97                api.tmdb.org
+3.161.193.11                files.tmdb.org
+99.84.132.11                themoviedb.org
+54.230.253.60               api.themoviedb.org
+99.84.132.11                www.themoviedb.org
+18.165.116.78               auth.themoviedb.org
+156.146.43.72               image.tmdb.org
+156.146.43.72               images.tmdb.org
+44.215.137.99               imdb.com
+54.230.76.82                www.imdb.com
+54.230.76.82                secure.imdb.com
+54.230.76.82                s.media-imdb.com
 44.215.137.99               us.dd.imdb.com
-13.33.164.215               www.imdb.to
-44.215.137.99               origin-www.imdb.com
-13.33.163.63                ia.media-imdb.com
-3.169.171.81                thetvdb.com
-13.33.163.76                api.thetvdb.com
-151.101.21.16               f.media-amazon.com
-18.161.6.84                 imdb-video.media-imdb.com
-# Update time: 2026-12-21T08:50:33+08:00
+54.230.76.82                www.imdb.to
+98.82.158.179               origin-www.imdb.com
+3.171.165.167               ia.media-imdb.com
+13.32.192.80                thetvdb.com
+18.165.107.112              api.thetvdb.com
+151.101.53.16               f.media-amazon.com
+18.165.116.104              imdb-video.media-imdb.com
+# Update time: 2026-12-22T03:36:35+08:00
 # IPv4 Update url: https://raw.githubusercontent.com/hizml/CheckTMDB/refs/heads/main/Tmdb_host_ipv4
 # IPv6 Update url: https://raw.githubusercontent.com/hizml/CheckTMDB/refs/heads/main/Tmdb_host_ipv6
 # Star me: https://github.com/hizml/CheckTMDB
