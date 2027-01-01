@@ -51,28 +51,28 @@ CheckTMDB 自动检测和更新 TMDB、IMDb、TheTVDB 等影视数据库域名�
 
 ```bash
 # Tmdb Hosts Start
-18.160.200.13               tmdb.org
-13.32.205.89                api.tmdb.org
-3.167.163.44                files.tmdb.org
-18.173.180.107              themoviedb.org
-13.249.141.55               api.themoviedb.org
-18.173.180.107              www.themoviedb.org
-99.86.77.68                 auth.themoviedb.org
-169.150.236.107             image.tmdb.org
-169.150.236.97              images.tmdb.org
+18.155.192.38               tmdb.org
+52.85.151.77                api.tmdb.org
+3.169.173.123               files.tmdb.org
+13.226.38.29                themoviedb.org
+18.244.214.89               api.themoviedb.org
+3.169.173.76                www.themoviedb.org
+13.249.74.105               auth.themoviedb.org
+169.150.249.166             image.tmdb.org
+143.244.50.83               images.tmdb.org
 98.82.155.134               imdb.com
-3.168.39.114                www.imdb.com
-3.168.39.114                secure.imdb.com
-3.168.39.114                s.media-imdb.com
-98.82.155.134               us.dd.imdb.com
-3.168.39.114                www.imdb.to
-44.215.137.99               origin-www.imdb.com
-140.248.145.16              ia.media-imdb.com
-3.162.172.98                thetvdb.com
-3.167.162.86                api.thetvdb.com
-140.248.145.16              f.media-amazon.com
-52.85.40.3                  imdb-video.media-imdb.com
-# Update time: 2027-01-01T10:19:10+08:00
+18.155.183.69               www.imdb.com
+18.155.183.69               secure.imdb.com
+18.155.183.69               s.media-imdb.com
+44.215.137.99               us.dd.imdb.com
+18.155.183.69               www.imdb.to
+98.82.155.134               origin-www.imdb.com
+18.238.188.189              ia.media-imdb.com
+13.249.76.81                thetvdb.com
+65.8.184.81                 api.thetvdb.com
+151.101.201.16              f.media-amazon.com
+18.238.192.103              imdb-video.media-imdb.com
+# Update time: 2027-01-02T01:49:32+08:00
 # IPv4 Update url: https://raw.githubusercontent.com/hizml/CheckTMDB/refs/heads/main/Tmdb_host_ipv4
 # IPv6 Update url: https://raw.githubusercontent.com/hizml/CheckTMDB/refs/heads/main/Tmdb_host_ipv6
 # Star me: https://github.com/hizml/CheckTMDB
@@ -80,29 +80,29 @@ CheckTMDB 自动检测和更新 TMDB、IMDb、TheTVDB 等影视数据库域名�
 
 ```
 
-该内容会自动定时更新， 数据更新时间：2027-01-01T10:19:10+08:00
+该内容会自动定时更新， 数据更新时间：2027-01-02T01:49:32+08:00
 
 #### 3.1.2 IPv6地址复制下面的内容
 
 ```bash
 # Tmdb Hosts Start
-2600:9000:2340:ae00:10:db24:6940:93a1              tmdb.org
-2600:9000:2015:9400:10:fb02:4000:93a1              api.tmdb.org
-2600:9000:27da:1400:5:da10:7440:93a1               files.tmdb.org
-2600:9000:214b:8000:e:5373:440:93a1                themoviedb.org
-2600:9000:212f:8e00:c:174a:c400:93a1               api.themoviedb.org
-2600:9000:214b:f400:e:5373:440:93a1                www.themoviedb.org
-2600:9000:2137:2600:16:e4a1:eb00:93a1              auth.themoviedb.org
-2400:52e0:1a00::1348:1                             image.tmdb.org
-2400:52e0:1a00::1348:1                             images.tmdb.org
+2600:9000:24bb:d600:10:db24:6940:93a1              tmdb.org
+2600:9000:201e:de00:10:fb02:4000:93a1              api.tmdb.org
+2600:9000:204d:5200:5:da10:7440:93a1               files.tmdb.org
+2600:9000:21dd:3000:e:5373:440:93a1                themoviedb.org
+2600:9000:25f0:9600:c:174a:c400:93a1               api.themoviedb.org
+2600:9000:21dd:a200:e:5373:440:93a1                www.themoviedb.org
+2600:9000:2475:8800:16:e4a1:eb00:93a1              auth.themoviedb.org
+2400:52e0:1a01::1111:1                             image.tmdb.org
+2400:52e0:1a01::1111:1                             images.tmdb.org
 d2bytcopxu066p.cloudfront.net.                     www.imdb.com
-www.imdb.com.                                      secure.imdb.com
-d2bytcopxu066p.cloudfront.net.                     s.media-imdb.com
-tp.391b988c0-frontier.imdb.com.                    www.imdb.to
-2a04:4e42:94::272                                  ia.media-imdb.com
-2a04:4e42:94::272                                  f.media-amazon.com
+d2bytcopxu066p.cloudfront.net.                     secure.imdb.com
+www.imdb.com.                                      s.media-imdb.com
+d2bytcopxu066p.cloudfront.net.                     www.imdb.to
+2600:9000:2119:6200:1d:d7f6:39d6:dba1              ia.media-imdb.com
+2a04:4e42:a::272                                   f.media-amazon.com
 d22ohr3ltkx6p.cloudfront.net.                      imdb-video.media-imdb.com
-# Update time: 2027-01-01T10:19:10+08:00
+# Update time: 2027-01-02T01:49:32+08:00
 # IPv4 Update url: https://raw.githubusercontent.com/hizml/CheckTMDB/refs/heads/main/Tmdb_host_ipv4
 # IPv6 Update url: https://raw.githubusercontent.com/hizml/CheckTMDB/refs/heads/main/Tmdb_host_ipv6
 # Star me: https://github.com/hizml/CheckTMDB
@@ -110,7 +110,7 @@ d22ohr3ltkx6p.cloudfront.net.                      imdb-video.media-imdb.com
 
 ```
 
-该内容会自动定时更新， 数据更新时间：2027-01-01T10:19:10+08:00
+该内容会自动定时更新， 数据更新时间：2027-01-02T01:49:32+08:00
 
 > [!NOTE]
 > 由于项目搭建在Github Aciton，延时数据获取于Github Action 虚拟主机网络环境，请自行测试可用性，建议使用本地网络环境自动设置。
